@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Aishwarya Kumar Designs</title>
+  <meta name="description" content="Start your project with Aishwarya Kumar Designs — send an enquiry or follow us on Instagram.">
+  <link rel="icon" type="image/png" href="assets/img/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Aishwarya Kumar Designs — home">
+        <img class="logo-light" src="assets/img/logo/logo-light.png" alt="Aishwarya Kumar Designs logo">
+        <img class="logo-dark" src="assets/img/logo/logo-dark.png" alt="" aria-hidden="true">
+        <span class="brand-name">Aishwarya Kumar<small>Designs</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">MENU <span class="bars"></span></button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#studio">Studio</a>
+        <a href="contact.html" class="btn btn-light active">Start a project <span class="arrow"></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="bg" style="background-image:url('assets/img/projects/heera/heera-21.jpg')"></div>
+    <img class="watermark" src="assets/img/logo/logo-light.png" alt="" aria-hidden="true">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</div>
+      <h1>Let's <em>talk</em></h1>
+      <p>Planning a new home, renovation or workspace? Tell us a little about it and we'll get in touch.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="form-card reveal">
+        <img class="watermark" src="assets/img/logo/logo-dark.png" alt="" aria-hidden="true">
+        <span class="eyebrow">Project enquiry</span>
+        <h2>Tell us about your space</h2>
+        <p style="color:var(--stone)">Fields marked <span style="color:var(--bronze)">*</span> are required.</p>
+
+        <!-- Works without JavaScript too: falls back to a normal POST to FormSubmit -->
+        <form id="contact-form" action="https://formsubmit.co/aishwaryamallick4@gmail.com" method="POST" novalidate>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="New enquiry — Aishwarya Kumar Designs">
+          <input type="hidden" name="_template" value="table">
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Full name <span class="req">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="req">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone <span class="req">*</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+()\-\s]{7,}" required>
+            </div>
+            <div class="field">
+              <label for="f-city">Project location</label>
+              <input id="f-city" name="location" type="text" placeholder="e.g. Gachibowli, Hyderabad">
+            </div>
+            <div class="field full">
+              <label>Project type</label>
+              <div class="chips">
+                <label><input type="radio" name="project_type" value="Apartment"><span>Apartment</span></label>
+                <label><input type="radio" name="project_type" value="Villa / Independent house"><span>Villa / House</span></label>
+                <label><input type="radio" name="project_type" value="Kitchen / Wardrobes"><span>Kitchen / Wardrobes</span></label>
+                <label><input type="radio" name="project_type" value="Office / Commercial"><span>Office / Commercial</span></label>
+                <label><input type="radio" name="project_type" value="Architecture"><span>Architecture</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-size">Approx. size / configuration</label>
+              <input id="f-size" name="size" type="text" placeholder="e.g. 3 BHK, 1,800 sq ft">
+            </div>
+            <div class="field">
+              <label for="f-budget">Budget range</label>
+              <select id="f-budget" name="budget">
+                <option value="">Prefer not to say</option>
+                <option>Under ₹10 lakh</option>
+                <option>₹10 – 20 lakh</option>
+                <option>₹20 – 40 lakh</option>
+                <option>₹40 lakh +</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-timeline">When would you like to start?</label>
+              <select id="f-timeline" name="timeline">
+                <option value="">Not sure yet</option>
+                <option>Immediately</option>
+                <option>Within 1–3 months</option>
+                <option>Within 3–6 months</option>
+                <option>Later this year</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-contact">Preferred contact</label>
+              <select id="f-contact" name="preferred_contact">
+                <option>Phone call</option>
+                <option>WhatsApp</option>
+                <option>Email</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="f-message">Tell us about your project <span class="req">*</span></label>
+              <textarea id="f-message" name="message" required placeholder="Rooms, style you love, anything we should know…"></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <small>Your details are only used to respond to your enquiry.</small>
+            <button class="btn btn-solid" type="submit">Send enquiry <span class="arrow"></span></button>
+          </div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside>
+        <div class="side-card insta-card reveal reveal-delay-1">
+          <span class="eyebrow" style="color:#e5d2b4">Follow our work</span>
+          <h3>On Instagram</h3>
+          <p>Scan the code with your phone camera to see our latest projects and behind-the-scenes.</p>
+          <a href="https://www.instagram.com/aishwaryakumardesigns/" target="_blank" rel="noopener">
+            <img class="qr" src="assets/img/instagram-qr.svg" alt="QR code linking to instagram.com/aishwaryakumardesigns">
+          </a>
+          <a class="handle" href="https://www.instagram.com/aishwaryakumardesigns/" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            @aishwaryakumardesigns
+          </a><br>
+          <a class="btn btn-light" href="https://www.instagram.com/aishwaryakumardesigns/" target="_blank" rel="noopener">Open Instagram <span class="arrow"></span></a>
+        </div>
+
+        <div class="side-card reveal reveal-delay-2">
+          <span class="eyebrow">What happens next</span>
+          <h3>Simple &amp; personal</h3>
+          <ul class="list-steps">
+            <li>We review your enquiry and reply within 1–2 working days.</li>
+            <li>A short call to understand your space, style and budget.</li>
+            <li>A site visit and a tailored design proposal.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img class="watermark" src="assets/img/logo/logo-light.png" alt="" aria-hidden="true">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo/logo-bronze.png" alt="Aishwarya Kumar Designs">
+          <p>Architecture &amp; interior design studio creating calm, crafted homes and workspaces.</p>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Services</h4><ul><li>Residential interiors</li><li>Kitchens &amp; joinery</li><li>Space planning</li><li>3D visualisation</li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/aishwaryakumardesigns/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="contact.html">Send an enquiry</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Aishwarya Kumar Designs. All rights reserved.</span><span>Designed with care.</span></div>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
