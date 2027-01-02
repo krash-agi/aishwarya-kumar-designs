@@ -48,11 +48,9 @@
         <h2>Tell us about your space</h2>
         <p style="color:var(--stone)">Fields marked <span style="color:var(--bronze)">*</span> are required.</p>
 
-        <!-- Works without JavaScript too: falls back to a normal POST to FormSubmit -->
-        <form id="contact-form" action="https://formsubmit.co/aishwaryamallick4@gmail.com" method="POST" novalidate>
+        <!-- Submissions are sent to a Google Form (see GOOGLE_FORM in js/main.js). Without JavaScript, visitors are taken to the Google Form itself. -->
+        <form id="contact-form" action="https://docs.google.com/forms/d/e/1FAIpQLSeL-1SwJFDh-xn66ytvUazmqwAp49yReIp5qg3G6zoW3Ugv7w/viewform" method="GET" novalidate>
           <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <input type="hidden" name="_subject" value="New enquiry — Aishwarya Kumar Designs">
-          <input type="hidden" name="_template" value="table">
           <div class="form-grid">
             <div class="field">
               <label for="f-name">Full name <span class="req">*</span></label>

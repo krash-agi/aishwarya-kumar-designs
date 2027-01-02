@@ -3,6 +3,22 @@
   "use strict";
 
   var CONTACT_EMAIL = "aishwaryamallick4@gmail.com";
+  // Contact form → Google Form. Map each website field name to its Google Form "entry.<id>".
+  var GOOGLE_FORM = {
+    action: "https://docs.google.com/forms/d/e/1FAIpQLSeL-1SwJFDh-xn66ytvUazmqwAp49yReIp5qg3G6zoW3Ugv7w/formResponse",
+    fields: {
+      name: "entry.364764779",
+      email: "entry.1639270382",
+      phone: "entry.1560087274",
+      location: "entry.117853294",
+      project_type: "entry.1477105923",
+      size: "entry.337709197",
+      timeline: "entry.1905818704",
+      budget: "entry.35084928",
+      preferred_contact: "entry.1502878032",
+      message: "entry.306554294"
+    }
+  };
   var projects = window.PROJECTS || [];
   var page = document.body.getAttribute("data-page");
 
@@ -227,18 +243,16 @@
 
       var fd = new FormData(form), data = {};
       fd.forEach(function (v, k) { data[k] = data[k] ? data[k] + ", " + v : v; });
-      data._subject = "New enquiry from " + data.name + " — Aishwarya Kumar Designs";
-      data._template = "table";
-      data._captcha = "false";
+
+      var body = new URLSearchParams();
+      Object.keys(GOOGLE_FORM.fields).forEach(function (k) {
+        if (data[k]) body.append(GOOGLE_FORM.fields[k], data[k]);
+      });
 
       btn.disabled = true; btn.firstChild.textContent = "Sending… ";
-      fetch("https://formsubmit.co/ajax/" + CONTACT_EMAIL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(data)
-      }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-        .then(function (res) {
-          if (!res.ok || String(res.j.success) === "false") throw new Error(res.j.message || "Submission failed");
+      // Google Forms sends no CORS headers, so the response is opaque; a resolved fetch means it was delivered.
+      fetch(GOOGLE_FORM.action, { method: "POST", mode: "no-cors", body: body })
+        .then(function () {
           form.reset();
           status.className = "form-status ok";
           status.textContent = "Thank you, " + data.name.split(" ")[0] + "! Your message has been sent. We'll be in touch within 1–2 working days.";
